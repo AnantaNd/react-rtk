@@ -1,11 +1,22 @@
+import { JSX } from 'react';
 import { Navigate } from 'react-router-dom';
 
-function PrivateRoute({ children }) {
-  let user;
+interface User {
+  roles?: {
+    name: string;
+  };
+}
+
+interface PrivateRouteProps {
+  children: JSX.Element;
+}
+
+function PrivateRoute({ children }: PrivateRouteProps) {
+  let user: User | null;
 
   // get data from local storage
   try {
-    user = JSON.parse(localStorage.getItem('user'));
+    user = JSON.parse(localStorage.getItem('user') || 'null') as User | null;
   } catch (e) {
     user = null; // if parsing failed => user == null
     return e;
@@ -13,9 +24,9 @@ function PrivateRoute({ children }) {
 
   // if user not null (login), direct by role and path
   if (user) {
-    if (user.roles && user.roles.name === 'role1') {
+    if (user.roles && user.roles.name === '') {
       // direct page by path default
-      return <Navigate to="/role1/home" />;
+      return <Navigate to="/" />;
     }
   }
 

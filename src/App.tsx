@@ -1,13 +1,13 @@
-import LoginPage from './pages/login/login';
-import RootLayout from './components/molecules/layouts/RootLayout';
+import { BrowserRouter } from 'react-router-dom';
+
+import AppRoutes from './routes/AppRoutes';
 
 function App() {
   return (
-    <>
-      <RootLayout>
-        <LoginPage />
-      </RootLayout>
-    </>
+    <BrowserRouter>
+      <AppRoutes />
+      {/* <RootLayout /> */}
+    </BrowserRouter>
   );
 }
 

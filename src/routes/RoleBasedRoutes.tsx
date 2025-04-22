@@ -1,10 +1,22 @@
+import { JSX } from 'react';
 import { Navigate } from 'react-router-dom';
 
-function RoleBasedRoute({ children, role }) {
+interface User {
+  roles: {
+    name: string;
+  };
+}
+
+interface RoleBasedRouteProps {
+  children: JSX.Element;
+  role: string;
+}
+
+function RoleBasedRoute({ children, role }: RoleBasedRouteProps) {
   // get data from local storage and validate user
-  let user;
+  let user: User | null;
   try {
-    user = JSON.parse(localStorage.getItem('user'));
+    user = JSON.parse(localStorage.getItem('user') || 'null') as User | null;
   } catch (e) {
     user = null;
     return e;
