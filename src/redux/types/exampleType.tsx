@@ -1,0 +1,4 @@
+//deklarasi action -> ubah 'example dengan action id"
+export const EXAMPLE_REQUEST = 'EXAMPLE_REQUEST';
+export const EXAMPLE_SUCCESS = 'EXAMPLE_SUCCESS';
+export const EXAMPLE_FAILURE = 'EXAMPLE_FAILURE';
