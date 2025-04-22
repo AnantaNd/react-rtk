@@ -1,8 +1,5 @@
-import LoginPage from '../pages/login/login';
 import RootLayout from '../components/molecules/layouts/RootLayout';
 import { Routes, Route } from 'react-router-dom';
-import PrivateRoute from './PrivateRoute';
-import RoleBasedRoute from './RoleBasedRoutes';
 import DashboardPage from '../pages/dashboard/dashboard';
 
 function AppRoutes() {
