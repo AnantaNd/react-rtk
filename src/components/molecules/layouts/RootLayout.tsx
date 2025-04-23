@@ -5,14 +5,14 @@ import { SidebarProvider, SidebarInset } from '../../ui/sidebar';
 
 export default function RootLayout() {
   return (
-    <div className="min-h-screen w-full bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100">
+    <div className="min-h-screen w-full ">
       <SidebarProvider>
         <GlassSidebar />
-        <SidebarInset className="flex flex-col">
+        <SidebarInset>
           <GlassNavbar />
-          <main className="flex-1 p-6">
+          <div className="mt-16 w-full min-h-screen  backdrop-blur-lg px-6 py-4">
             <Outlet />
-          </main>
+          </div>
         </SidebarInset>
       </SidebarProvider>
     </div>

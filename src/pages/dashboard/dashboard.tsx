@@ -1,5 +1,3 @@
-'use client';
-
 import {
   BarChart3,
   Users,
@@ -34,8 +32,8 @@ import {
 
 export default function DashboardPage() {
   return (
-    <div className="p-6 bg-gray-50 min-h-screen">
-      <div className="max-w-7xl mx-auto">
+    <>
+      <div className="mx-auto">
         <h1 className="text-2xl font-semibold text-gray-900">Dashboard</h1>
 
         {/* Stats cards */}
@@ -209,7 +207,7 @@ export default function DashboardPage() {
           </Card>
         </div>
       </div>
-    </div>
+    </>
   );
 }
 

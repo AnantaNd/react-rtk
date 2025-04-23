@@ -1,4 +1,4 @@
-import { JSX } from 'react';
+import React from 'react';
 import { Navigate } from 'react-router-dom';
 
 interface User {
@@ -8,7 +8,7 @@ interface User {
 }
 
 interface PrivateRouteProps {
-  children: JSX.Element;
+  children: React.ReactNode;
 }
 
 function PrivateRoute({ children }: PrivateRouteProps) {
