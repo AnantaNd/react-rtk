@@ -1,5 +1,5 @@
 import type * as React from 'react';
-import { LayoutDashboard, LogOut } from 'lucide-react';
+import { Database, Key, LayoutDashboard, LogOut } from 'lucide-react';
 import { cn } from '../../../lib/utils';
 import {
   Sidebar,
@@ -23,8 +23,14 @@ const navItems: NavItem[] = [
     isActive: false,
   },
   {
+    title: 'User',
+    icon: Database,
+    href: '/user',
+    isActive: false,
+  },
+  {
     title: 'Login',
-    icon: LayoutDashboard,
+    icon: Key,
     href: '/login',
     isActive: false,
   },

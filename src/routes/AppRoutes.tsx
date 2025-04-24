@@ -2,6 +2,7 @@ import RootLayout from '../components/molecules/layouts/RootLayout';
 import { Routes, Route } from 'react-router-dom';
 import DashboardPage from '../pages/dashboard/dashboard';
 import LoginPage from '../pages/login/login';
+import UserPage from '../pages/user/user';
 
 function AppRoutes() {
   return (
@@ -25,6 +26,7 @@ function AppRoutes() {
         }
       >
         <Route path="/" element={<DashboardPage />} />
+        <Route path="/user" element={<UserPage />} />
         <Route path="/login" element={<LoginPage />} />
       </Route>
     </Routes>

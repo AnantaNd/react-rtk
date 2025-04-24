@@ -13,7 +13,7 @@ export default function TableContainer({ data, header }: tableContainerProps) {
       <TableHeader>
         <TableRow>
           {header.map((item, index) => (
-            <TableCell key={index} className="text-center">
+            <TableCell key={index} className="px-4 font-semibold">
               {item}
             </TableCell>
           ))}
