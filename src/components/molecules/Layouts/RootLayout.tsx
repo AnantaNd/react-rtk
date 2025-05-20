@@ -1,7 +1,7 @@
 import { Outlet } from 'react-router-dom';
+import { SidebarProvider, SidebarInset } from '../../ui/sidebar';
 import { GlassSidebar } from './GlassSidebar';
 import { GlassNavbar } from './GlassNavbar';
-import { SidebarProvider, SidebarInset } from '../../ui/sidebar';
 
 export default function RootLayout() {
   return (

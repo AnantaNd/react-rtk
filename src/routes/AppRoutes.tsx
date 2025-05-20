@@ -1,5 +1,5 @@
-import RootLayout from '@/components/molecules/layouts/RootLayout';
-import DashboardPage from '@/pages/dashboard/dashboard';
+import RootLayout from '@/components/molecules/Layouts/RootLayout';
+import DashboardPage from '@/pages/dashboard/dashboardPage';
 import { Routes, Route } from 'react-router-dom';
 
 function AppRoutes() {
