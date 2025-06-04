@@ -1,8 +1,11 @@
 import { configureStore } from '@reduxjs/toolkit';
+import { exampleSlice } from './slices/exampleSlice';
+import { packageSlice } from './slices/packageSlice';
 
 const store = configureStore({
   reducer: {
-    // exampleStore:nameStore
+    example: exampleSlice.reducer,
+    package: packageSlice.reducer,
   },
 });
 
