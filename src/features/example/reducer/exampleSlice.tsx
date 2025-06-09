@@ -1,10 +1,7 @@
-// ============================================
-// 3. FILE: reducers/exampleReducer.ts
-// ============================================
-
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { ExampleState, ExampleData } from '../types/exampleType';
-import { exampleAction } from '../actions/exampleAction';
+
+import { exampleAction } from './exampleAction';
+import { ExampleData, ExampleState } from './exampleType';
 
 const initialState: ExampleState = {
   data: null,

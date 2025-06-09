@@ -1,4 +1,4 @@
-import RootLayout from '@/components/molecules/Layouts/RootLayout';
+import RootLayout from '@/components/Layouts/RootLayout';
 import DashboardPage from '@/pages/dashboard/dashboardPage';
 import { Routes, Route } from 'react-router-dom';
 

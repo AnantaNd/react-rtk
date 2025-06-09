@@ -1,10 +1,7 @@
-// ============================================
-// 2. FILE: actions/exampleActions.ts
-// ============================================
-
 import { createAsyncThunk } from '@reduxjs/toolkit';
 import apiClient from '@/utils/axiosConfig';
-import { ExampleData } from '../types/exampleType';
+import { ExampleData } from './exampleType';
+import { ApiErrorResponse, ApiResponse } from '@/utils/interface';
 
 // Interface untuk payload yang dikirim ke action
 interface ExampleActionPayload {
@@ -18,25 +15,6 @@ interface ExampleActionPayload {
     name: string;
     description: string;
   };
-}
-
-// Interface untuk API response
-interface ApiResponse<T> {
-  data: T;
-  message?: string;
-  status: number;
-}
-
-// Interface untuk error response
-interface ApiErrorResponse {
-  response?: {
-    data?: {
-      message?: string;
-      errors?: Record<string, string[]>;
-    };
-    status?: number;
-  };
-  message?: string;
 }
 
 // Async thunk untuk EXAMPLE operation
@@ -61,7 +39,7 @@ export const exampleAction = createAsyncThunk<
   }
 });
 
-// RTK otomatis membuat 3 action creators:
+// RTK  3 action creators:
 // - exampleAction.pending   -> 'example/exampleAction/pending'
 // - exampleAction.fulfilled -> 'example/exampleAction/fulfilled'
 // - exampleAction.rejected  -> 'example/exampleAction/rejected'
